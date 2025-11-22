@@ -1,0 +1,19 @@
+curl 'https://catalog.awsevents.com/api/search' \
+  -H 'accept: */*' \
+  -H 'accept-language: es-419,es;q=0.9,es-ES;q=0.8,en;q=0.7,en-GB;q=0.6,en-US;q=0.5,ja;q=0.4,es-MX;q=0.3' \
+  -H 'content-type: application/x-www-form-urlencoded; charset=UTF-8' \
+  -b 'at_check=true; AMCVS_7742037254C95E840A4C98A6%40AdobeOrg=1; s_cc=true; _mkto_trk=id:112-TZM-766&token:_mch-awsevents.com-1761070661399-69089; rfjwt=98eb55099b904846aec7f26122cd52a0; awsccc=eyJlIjoxLCJwIjoxLCJmIjoxLCJhIjoxLCJpIjoiZWI5NTk2NWUtZDlmMC00NDRhLTg4ZjUtODdkYzQwMDUwOWI3IiwidiI6IjEifQ==; mbox=PC#176a430433134634a3e18554f7c1b6a2.34_0#1826045949|session#df34d63fc4374e0fb654520c8ebe5eae#1762803009; s_eVar60=direct; 1586783053443001TvYm=1761070908248001nJgm-1762807267779001yZZ9; AMCV_7742037254C95E840A4C98A6%40AdobeOrg=1585540135%7CMCIDTS%7C20403%7CMCMID%7C37692384015350978393059867180304106822%7CMCAAMLH-1763412070%7C7%7CMCAAMB-1763412070%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1762814470s%7CNONE%7CMCAID%7CNONE%7CMCSYNCSOP%7C411-20407%7CvVersion%7C4.4.0; s_sq=%5B%5BB%5D%5D; awsd2c-token-c=eyJraWQiOiJhYmRlNzRlNi03ZWEzLTQ2N2EtOTg1Ny0yNGI0YWNjM2IzN2QiLCJhbGciOiJFUzI1NiJ9.eyJ2aWQiOiIzMGNjYjFjMC1kOWRiLWE0MmUtNjE2Mi03NjIyOTQ5Nzc2ZjYiLCJpc3MiOiJzX3AiLCJleHAiOjE3NjI4MTAzODF9.MEQCIFXahM5vxTI2H_H3LaLsxTY5c6ZoD9AVkvzyR974Pzk6AiBAy-y5ilLLEKShdqpG-hPh8cHp0wu48GJS-uAjErnOLQ; aws-token-a-c=eyJraWQiOiJjMzIxODA0Ny0xNjJmLTQwMDEtOTVkYy1mZDk5NmJkYjQ1Y2IiLCJhbGciOiJFUzI1NiJ9.eyJpc3MiOiJzX3AiLCJleHAiOjE3NjI4MTAzODEsImFpZCI6IjA0Y2NiMWMwLWQ5ZGItZTQyYy1iZmNjLTg3ZWQzZmMyZWVhMSJ9.MEYCIQCo4XMXzQ7ovSj9rZO1B08nQaay93n_AqCjqz2Ca55QVgIhAO0XHl7T9HtBqNikepEz9p9y6Xh12syrCZkRFgxLsyZA; JSESSIONID=BE0606B807B6003E1F5E1509087996D6' \
+  -H 'origin: https://registration.awsevents.com' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://registration.awsevents.com/' \
+  -H 'rfapiprofileid: 3RLnuUk7l89cKK2yD9L4v4RTlGwEyJLx' \
+  -H 'rfauthtoken: 98eb55099b904846aec7f26122cd52a0' \
+  -H 'rfwidgetid: QNo5ySw8IarY51RBuM1VMy8dhCq2uudd' \
+  -H 'sec-ch-ua: "Chromium";v="142", "Microsoft Edge";v="142", "Not_A Brand";v="99"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "Windows"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0' \
+  --data-raw 'type=session&browserTimezone=America%2FMexico_City&catalogDisplay=list&from=50'
